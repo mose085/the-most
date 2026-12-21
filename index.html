@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>외계고양이로 변신하기</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1><mark>외계고양이로 변신하기</mark></h1>
+    <h3>인간계정은 쓸 수 없습니다. 고양이의 계정을 만드세요</h3>
+    <div>
+        <label for="username">외계고양이 개체번호:</label>
+        <input type="text" id="username" name="username"/>
+    </div>
+    <div>
+        <label for="pass">비밀번호:</label>
+        <input type="password" id="pass" name="password" minlength="8" required/>
+    </div>
+        <input type="submit" value="계정생성"/> 
+        <br>
+        <br>
+        <br>
+    <h3>외계고양이로 변신하기 위해 코스튬구매하기</h3>
+    <label> 원하는 가격대를 입력하세요 : $<input type=number min=0 step=0.01 name=price></label> <br>
+    <br>
+    <br>
+    <br>
+    <h3>변신하고싶은 마음이 어느정도인가요?(낮으면 변신할 수 없습니다)</h3>
+    <input type="range" min="-100" max="100" value="0" step="10" name="power" list="powers">
+    <datalist id="powers">
+    <option value="0">
+    <option value="-30">
+    <option value="30">
+    <option value="++50">
+    </datalist>
+    <br>
+    <br>
+    <br>
+    <br>
+    <h3>외계고양이 구경하기</h3>
+    <img src="https://i.imgur.com/ffA0waa.jpeg" width="1500">
+</body>
+</html>

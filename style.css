@@ -1,0 +1,21 @@
+@media screen and (max-width: 900px) {
+
+    body {
+        text-align: left;
+    }
+
+    img {
+        width: 100%;
+        height: auto;
+    }
+
+}
+
+@media screen and (min-width: 900px) and (max-width: 2000px) {
+
+    body {
+        text-align: center;
+    }
+
+}
+
